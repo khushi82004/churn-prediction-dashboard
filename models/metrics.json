@@ -1,0 +1,14 @@
+{
+  "best_model": "logistic_regression",
+  "test_metrics": {
+    "logistic_regression": {
+      "roc_auc": 0.8419204836084632,
+      "pr_auc": 0.6356527387265314
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.8300020667028338,
+      "pr_auc": 0.6347005391506004
+    }
+  },
+  "baseline_churn_rate": 0.2653698707936959
+}
